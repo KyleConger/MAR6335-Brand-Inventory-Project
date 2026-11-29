@@ -1,0 +1,450 @@
+{
+  "file": "C:\\Users\\Owner\\Desktop\\UF MBA Y2 Projects\\MAR6335 Brand Inventory Project\\Athletic Shoe Survey Results.xlsx",
+  "n_rows_total": 134,
+  "n_finished": 131,
+  "n_preview_finished": 1,
+  "n_field_finished": 130,
+  "n_incomplete": 3,
+  "column_labels": {
+    "StartDate": "Start Date",
+    "EndDate": "End Date",
+    "Status": "Response Type",
+    "Progress": "Progress",
+    "Duration (in seconds)": "Duration (in seconds)",
+    "Finished": "Finished",
+    "RecordedDate": "Recorded Date",
+    "ResponseId": "Response ID",
+    "DistributionChannel": "Distribution Channel",
+    "UserLanguage": "User Language",
+    "Last Seen Flow Element ID": "Last Seen Flow Element ID",
+    "Last Seen Question IDs": "Last Seen Question IDs",
+    "q1_purpose": "What do you mainly wear athletic shoes for? - Selected Choice",
+    "q1_purpose_6_TEXT": "What do you mainly wear athletic shoes for? - Other (please specify) - Text",
+    "q2_awareness": "When you think of athletic footwear brands, what are the first three that come to mind?",
+    "q3_awareness": "Which of the following brands of athletic shoes are you familiar with? (Select all that apply.)",
+    "q4_awareness_1": "How Familiar are you with the following brands? - Nike",
+    "q4_awareness_2": "How Familiar are you with the following brands? - Adidas",
+    "q4_awareness_3": "How Familiar are you with the following brands? - Hoka",
+    "q4_awareness_4": "How Familiar are you with the following brands? - On (On Running)",
+    "q4_awareness_5": "How Familiar are you with the following brands? - Brooks",
+    "q4_awareness_6": "How Familiar are you with the following brands? - New Balance",
+    "q4_awareness_7": "How Familiar are you with the following brands? - ASICS",
+    "q5_kpc_1": "When buying athletic shoes, how important is each of the following? - Comfort",
+    "q5_kpc_2": "When buying athletic shoes, how important is each of the following? - Durability",
+    "q5_kpc_3": "When buying athletic shoes, how important is each of the following? - Style",
+    "q5_kpc_4": "When buying athletic shoes, how important is each of the following? - Lightweight feel",
+    "q5_kpc_5": "When buying athletic shoes, how important is each of the following? - Innovative technology",
+    "q5_kpc_6": "When buying athletic shoes, how important is each of the following? - Eco-friendly materials",
+    "q5_kpc_7": "When buying athletic shoes, how important is each of the following? - Affordable price",
+    "q9_kpc": "Which athletic footwear brand would you most likely purchase today - Selected Choice",
+    "q9_kpc_8_TEXT": "Which athletic footwear brand would you most likely purchase today - Other - Text",
+    "q10_kpc": "How likely are you to purchase products from On (On Running) in the next 12 months?",
+    "q11_NPS": "On a scale of 0 to 10, how likely is it that you would recommend On to your friends or classmates?",
+    "q6_association": "Which of the following attributes do you associate with On (On Running)",
+    "q7_association_1": "How much do you agree with the following statements regarding On (On Running) Select all that apply - On Products are stylish",
+    "q7_association_2": "How much do you agree with the following statements regarding On (On Running) Select all that apply - On shoes are comfortable",
+    "q7_association_3": "How much do you agree with the following statements regarding On (On Running) Select all that apply - On is different from other shoe brands",
+    "q7_association_4": "How much do you agree with the following statements regarding On (On Running) Select all that apply - On products are worth their price",
+    "q7_association_5": "How much do you agree with the following statements regarding On (On Running) Select all that apply - On is credible",
+    "q8_association": "Which description best matches On (On Running) Select One",
+    "Q45": "What is the biggest reason you would consider purchasing On? - Selected Choice",
+    "Q45_7_TEXT": "What is the biggest reason you would consider purchasing On? - Other - Text",
+    "Q49": "What is the biggest reason you might avoid purchasing On? - Selected Choice",
+    "Q49_7_TEXT": "What is the biggest reason you might avoid purchasing On? - Other - Text",
+    "q12_Persona_1": "If On were a person, how well would each of the following describe it? - Sincere (down-to-earth, honest, wholesome, cheerful)",
+    "q12_Persona_2": "If On were a person, how well would each of the following describe it? - Exciting (daring, spirited, imaginative, up-to-date)",
+    "q12_Persona_3": "If On were a person, how well would each of the following describe it? - Competent (reliable, intelligent, successful)",
+    "q12_Persona_4": "If On were a person, how well would each of the following describe it? - Sophisticated (upper class, charming)",
+    "q12_Persona_5": "If On were a person, how well would each of the following describe it? - Rugged (outdoorsy, tough)",
+    "q13_ownership": "Have you ever owned an On product?",
+    "q14_ownership": "When was the last time you purchased an On Product?",
+    "q15_ownership_1": "How satisfied are you with your On purchase in regards to the following? 1 being very unsatisfied, 10 being very satisfied - Product quality",
+    "q15_ownership_2": "How satisfied are you with your On purchase in regards to the following? 1 being very unsatisfied, 10 being very satisfied - Product value",
+    "q15_ownership_3": "How satisfied are you with your On purchase in regards to the following? 1 being very unsatisfied, 10 being very satisfied - Product durability",
+    "q15_ownership_4": "How satisfied are you with your On purchase in regards to the following? 1 being very unsatisfied, 10 being very satisfied - Customer service",
+    "q15_ownership_5": "How satisfied are you with your On purchase in regards to the following? 1 being very unsatisfied, 10 being very satisfied - Over satisfaction",
+    "q20_ownership": "When purchasing On products, did you experience any issues?",
+    "q21_ownership": "If answered yes, please describe below",
+    "q16_profile": "About how much do you usually spend on a pair of athletic shoes?",
+    "q17_profile": "On average, how often do you run or exercise?",
+    "q18_profile": "What is your age?",
+    "q19_profile": "What best describes you? - Selected Choice",
+    "q19_profile_5_TEXT": "What best describes you? - Other (please describe) - Text"
+  },
+  "sample": {
+    "n_field_finished": 130,
+    "n_preview_excluded": 1,
+    "n_incomplete": 3,
+    "n_owners_code1": 0,
+    "purpose": {
+      "3.0": 60,
+      "2.0": 22,
+      "1.0": 37,
+      "6.0": 8,
+      "4.0": 3
+    },
+    "age": {
+      "2.0": 94,
+      "3.0": 24,
+      "4.0": 3,
+      "5.0": 7,
+      "6.0": 2
+    },
+    "gender_desc": {
+      "nan": 1,
+      "2.0": 82,
+      "1.0": 27,
+      "3.0": 14,
+      "6.0": 6
+    },
+    "spend": {
+      "2.0": 82,
+      "3.0": 32,
+      "4.0": 9,
+      "1.0": 2,
+      "6.0": 5
+    },
+    "exercise": {
+      "5.0": 41,
+      "4.0": 68,
+      "3.0": 16,
+      "6.0": 5
+    }
+  },
+  "awareness": {
+    "unaided_any_On": 36,
+    "unaided_first_On": 10,
+    "unaided_brand_counts": {
+      "Nike": 115,
+      "Adidas": 80,
+      "Hoka": 42,
+      "On": 36,
+      "New Balance": 34,
+      "ASICS": 23,
+      "Reebok": 1,
+      "Jordan": 1,
+      "Brooks": 46,
+      "Salomon": 5,
+      "Under Armour": 9
+    },
+    "first_brand_counts": {
+      "Nike": 98,
+      "Adidas": 10,
+      "On": 10,
+      "Hoka": 6,
+      "ASICS": 1,
+      "Salomon": 5
+    },
+    "aided_On": 116,
+    "aided_brand_counts": {
+      "Nike": 129,
+      "Adidas": 123,
+      "Hoka": 118,
+      "On (On Running)": 116,
+      "Brooks": 113,
+      "New Balance": 120,
+      "ASICS": 107
+    },
+    "familiarity_means": {
+      "Nike": {
+        "n": 130,
+        "mean": 4.876,
+        "sd": 0.331,
+        "min": 4.0,
+        "max": 5.0
+      },
+      "Adidas": {
+        "n": 130,
+        "mean": 4.372,
+        "sd": 1.016,
+        "min": 1.0,
+        "max": 5.0
+      },
+      "Hoka": {
+        "n": 130,
+        "mean": 3.76,
+        "sd": 1.171,
+        "min": 1.0,
+        "max": 5.0
+      },
+      "On (On Running)": {
+        "n": 130,
+        "mean": 4.054,
+        "sd": 1.168,
+        "min": 1.0,
+        "max": 5.0
+      },
+      "Brooks": {
+        "n": 130,
+        "mean": 3.155,
+        "sd": 1.449,
+        "min": 1.0,
+        "max": 5.0
+      },
+      "New Balance": {
+        "n": 130,
+        "mean": 4.155,
+        "sd": 1.162,
+        "min": 1.0,
+        "max": 5.0
+      },
+      "ASICS": {
+        "n": 130,
+        "mean": 3.395,
+        "sd": 1.444,
+        "min": 1.0,
+        "max": 5.0
+      }
+    }
+  },
+  "importance_kpc": {
+    "Comfort": {
+      "n": 130,
+      "mean": 5.969,
+      "sd": 1.633,
+      "min": 1.0,
+      "max": 7.0
+    },
+    "Durability": {
+      "n": 130,
+      "mean": 6.146,
+      "sd": 0.981,
+      "min": 1.0,
+      "max": 7.0
+    },
+    "Style": {
+      "n": 130,
+      "mean": 5.9,
+      "sd": 1.519,
+      "min": 2.0,
+      "max": 7.0
+    },
+    "Lightweight": {
+      "n": 130,
+      "mean": 4.9,
+      "sd": 1.559,
+      "min": 1.0,
+      "max": 7.0
+    },
+    "Innovation": {
+      "n": 130,
+      "mean": 3.931,
+      "sd": 1.521,
+      "min": 1.0,
+      "max": 7.0
+    },
+    "Eco-friendliness": {
+      "n": 130,
+      "mean": 3.254,
+      "sd": 1.366,
+      "min": 1.0,
+      "max": 6.0
+    },
+    "Affordability": {
+      "n": 130,
+      "mean": 5.046,
+      "sd": 1.34,
+      "min": 1.0,
+      "max": 7.0
+    }
+  },
+  "purchase_today_q9_raw": {
+    "nan": 1,
+    "1.0": 8,
+    "3.0": 6,
+    "5.0": 58,
+    "6.0": 16,
+    "2.0": 10,
+    "8.0": 6,
+    "7.0": 6,
+    "4.0": 19
+  },
+  "on_purchase_likelihood_q10": {
+    "n": 130,
+    "mean": 4.031,
+    "sd": 2.035,
+    "min": 1.0,
+    "max": 7.0
+  },
+  "nps": {
+    "n": 130,
+    "mean": 5.24,
+    "sd": 3.844,
+    "min": 0.0,
+    "max": 10.0,
+    "promoters": 33,
+    "passives": 36,
+    "detractors": 60,
+    "nps": -20.8
+  },
+  "q6_association_multiselect_raw_codes": {
+    "1": 65,
+    "2": 65,
+    "5": 63,
+    "6": 14,
+    "8": 66,
+    "4": 65,
+    "7": 66,
+    "9": 69,
+    "3": 4,
+    "10": 78,
+    "11": 10
+  },
+  "q7_labels": {
+    "q7_association_1": "How much do you agree with the following statements regarding On (On Running) Select all that apply - On Products are stylish",
+    "q7_association_2": "How much do you agree with the following statements regarding On (On Running) Select all that apply - On shoes are comfortable",
+    "q7_association_3": "How much do you agree with the following statements regarding On (On Running) Select all that apply - On is different from other shoe brands",
+    "q7_association_4": "How much do you agree with the following statements regarding On (On Running) Select all that apply - On products are worth their price",
+    "q7_association_5": "How much do you agree with the following statements regarding On (On Running) Select all that apply - On is credible"
+  },
+  "q7_agree_means": {
+    "q7_association_1": {
+      "n": 130,
+      "mean": 5.209,
+      "sd": 1.137,
+      "min": 1.0,
+      "max": 7.0
+    },
+    "q7_association_2": {
+      "n": 130,
+      "mean": 5.372,
+      "sd": 1.485,
+      "min": 1.0,
+      "max": 7.0
+    },
+    "q7_association_3": {
+      "n": 130,
+      "mean": 4.566,
+      "sd": 1.468,
+      "min": 1.0,
+      "max": 7.0
+    },
+    "q7_association_4": {
+      "n": 130,
+      "mean": 3.837,
+      "sd": 1.836,
+      "min": 1.0,
+      "max": 7.0
+    },
+    "q7_association_5": {
+      "n": 130,
+      "mean": 5.093,
+      "sd": 1.513,
+      "min": 1.0,
+      "max": 7.0
+    }
+  },
+  "q8_description_raw": {
+    "nan": 1,
+    "1.0": 44,
+    "3.0": 42,
+    "4.0": 22,
+    "2.0": 21
+  },
+  "consider_On_raw": {
+    "nan": 2,
+    "3.0": 34,
+    "2.0": 26,
+    "7.0": 1,
+    "5.0": 8,
+    "1.0": 28,
+    "8.0": 25,
+    "4.0": 6
+  },
+  "avoid_On_raw": {
+    "nan": 1,
+    "9.0": 54,
+    "8.0": 21,
+    "6.0": 15,
+    "2.0": 18,
+    "3.0": 9,
+    "1.0": 11,
+    "5.0": 1
+  },
+  "consider_other_text": [
+    "nan",
+    "nan",
+    "nan",
+    "nan",
+    "All of the above ",
+    "nan",
+    "nan",
+    "nan",
+    "nan",
+    "nan",
+    "nan",
+    "nan",
+    "nan",
+    "nan",
+    "nan",
+    "nan",
+    "nan",
+    "nan",
+    "nan",
+    "nan"
+  ],
+  "avoid_other_text": [],
+  "personality": {
+    "Sincerity": {
+      "n": 130,
+      "mean": 4.946,
+      "sd": 2.14,
+      "min": 1.0,
+      "max": 8.0
+    },
+    "Excitement": {
+      "n": 130,
+      "mean": 5.008,
+      "sd": 1.849,
+      "min": 1.0,
+      "max": 8.0
+    },
+    "Competence": {
+      "n": 130,
+      "mean": 5.277,
+      "sd": 1.901,
+      "min": 1.0,
+      "max": 8.0
+    },
+    "Sophistication": {
+      "n": 130,
+      "mean": 6.085,
+      "sd": 1.585,
+      "min": 1.0,
+      "max": 8.0
+    },
+    "Ruggedness": {
+      "n": 130,
+      "mean": 3.392,
+      "sd": 2.397,
+      "min": 1.0,
+      "max": 8.0
+    }
+  },
+  "ownership_raw": {
+    "nan": 1,
+    "4.0": 55,
+    "1.0": 74
+  },
+  "owner_satisfaction_labels": {
+    "q15_ownership_1": "How satisfied are you with your On purchase in regards to the following? 1 being very unsatisfied, 10 being very satisfied - Product quality",
+    "q15_ownership_2": "How satisfied are you with your On purchase in regards to the following? 1 being very unsatisfied, 10 being very satisfied - Product value",
+    "q15_ownership_3": "How satisfied are you with your On purchase in regards to the following? 1 being very unsatisfied, 10 being very satisfied - Product durability",
+    "q15_ownership_4": "How satisfied are you with your On purchase in regards to the following? 1 being very unsatisfied, 10 being very satisfied - Customer service",
+    "q15_ownership_5": "How satisfied are you with your On purchase in regards to the following? 1 being very unsatisfied, 10 being very satisfied - Over satisfaction"
+  },
+  "owner_satisfaction_means": {},
+  "q14_last_purchase_raw": {
+    "nan": 54,
+    "4.0": 27,
+    "2.0": 20,
+    "3.0": 11,
+    "5.0": 18
+  },
+  "q20_issues_raw": {
+    "nan": 54,
+    "2.0": 56,
+    "1.0": 20
+  },
+  "note_svu": "No classic Strength/Valence/Uniqueness triad columns found for A1–E4. Association measurement appears as multi-select attributes (q6) + five agree items (q7_1–5) + single description (q8)."
+}

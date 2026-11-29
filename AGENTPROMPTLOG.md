@@ -45,3 +45,5 @@ Format per entry: `(Model name) used to (do task), modified by the student.`
 (Composer) used to compile Slide 4 C2C evidence from Excel Perceived_Quality, Loyalty_Signals, Brand_Personality, Competitor_Comparisons, Key_Associations, and Quote_Bank into OnCloud_Slide4_Evidence.md, modified by the student.
 (Composer) used to derive heuristic association valence percents from Key_Associations pos/neg/mixed counts into OnCloud_Association_Valence_Percents.md, modified by the student.
 (Composer) used to recommend exact C2C quotes and proposed Voice of the Customer (slide 17) text from the funny-quotes shortlist and quote verification list, modified by the student.
+(Composer) used to analyze Athletic Shoe Survey Results.xlsx (means, frequencies, CBBE mapping vs C2C) into OnCloud_Survey_Results_Analysis.md and note SVU absence on the image matrix template, modified by the student.
+(Composer) used to convert OnCloud_Survey_Results_Analysis.md to PDF via reportlab (pandoc unavailable), modified by the student.
