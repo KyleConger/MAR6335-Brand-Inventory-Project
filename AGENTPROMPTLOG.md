@@ -29,3 +29,19 @@ Format per entry: `(Model name) used to (do task), modified by the student.`
 (Composer) used to add On Cloud perceptual map sketch and consolidated Brand Exploratory full draft, modified by the student.
 (Composer) used to resume On Cloud exploratory packet consistency pass and recruitment/quote verification aids, modified by the student.
 (Composer) used to commit On Cloud Brand Exploratory deliverables, gitignore oversized Reddit JSONL dumps, and sync to GitHub, modified by the student.
+
+## 2026-11-25
+
+(Composer) used to create On Cloud Brand Exploratory PowerPoint from C2C packet using UF MBA theme, modified by the student.
+(Composer) used to apply Kyle Conger UF MBA Theme.thmx by extracting theme1.xml colors/fonts (dk2 #0E2841, accent1 #156082, accent2 #E97132, Aptos Display/Aptos, bg #EEF3F4) into python-pptx styling and injecting theme1.xml into the PPTX zip (python-pptx cannot apply .thmx directly), modified by the student.
+(Claude Opus) used to rebuild On Cloud exploratory PowerPoint with proper UF MBA theme layouts/placeholders, modified by the student.
+
+## 2026-11-28
+
+(Composer) used to break down On Cloud C2C Reddit sources by volume, sentiment evidence, and inferred knowledge level from the Excel workbook and drafts, modified by the student.
+(Composer) used to mine local Reddit JSONL and Excel Quote_Bank for funny-but-informative On Cloud quotes (score > 30) for the two C2C findings slides, modified by the student.
+(Composer) used to build an expandable On Cloud C2C brand associations canvas and companion markdown from Excel Key_Associations, modified by the student.
+(Composer) used to recompute On Cloud association themes by subreddit from local JSONL (matching mine rules) and save OnCloud_Associations_By_Source.md, modified by the student.
+(Composer) used to compile Slide 4 C2C evidence from Excel Perceived_Quality, Loyalty_Signals, Brand_Personality, Competitor_Comparisons, Key_Associations, and Quote_Bank into OnCloud_Slide4_Evidence.md, modified by the student.
+(Composer) used to derive heuristic association valence percents from Key_Associations pos/neg/mixed counts into OnCloud_Association_Valence_Percents.md, modified by the student.
+(Composer) used to recommend exact C2C quotes and proposed Voice of the Customer (slide 17) text from the funny-quotes shortlist and quote verification list, modified by the student.

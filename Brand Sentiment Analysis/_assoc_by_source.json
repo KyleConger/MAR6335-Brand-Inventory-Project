@@ -1,0 +1,151 @@
+{
+  "method": "Recomputed from local JSONL with _oncloud_c2c_mine.py is_on_relevant + ASSOCIATION_THEMES / theme_hits. Workbook has no association-by-subreddit sheet.",
+  "scanned_records": 298854,
+  "on_relevant_hits_recomputed": 12392,
+  "on_relevant_by_subreddit_recomputed": {
+    "AskRunningShoeGeeks": 693,
+    "ONrunning": 10991,
+    "runningfashion": 159,
+    "runningshoes": 403,
+    "Sneakers": 146
+  },
+  "excel_sample_size_cell": "Records scanned: 298,854 (39,782 posts; 259,072 comments). On-relevant hits: 12,392 (668 posts; 11,724 comments). Hit rate: 4.15%.",
+  "top8": [
+    {
+      "theme": "Style / fashion / aesthetics",
+      "excel": {
+        "rank": 1,
+        "n": 1628,
+        "pct": 13.14
+      },
+      "recomputed_total": 1628,
+      "by_subreddit": {
+        "ONrunning": 1149,
+        "AskRunningShoeGeeks": 283,
+        "runningshoes": 125,
+        "Sneakers": 44,
+        "runningfashion": 27
+      },
+      "match_excel": true
+    },
+    {
+      "theme": "Fit / sizing / narrow",
+      "excel": {
+        "rank": 2,
+        "n": 1080,
+        "pct": 8.72
+      },
+      "recomputed_total": 1080,
+      "by_subreddit": {
+        "ONrunning": 763,
+        "AskRunningShoeGeeks": 206,
+        "runningshoes": 81,
+        "Sneakers": 11,
+        "runningfashion": 19
+      },
+      "match_excel": true
+    },
+    {
+      "theme": "Comfort",
+      "excel": {
+        "rank": 3,
+        "n": 874,
+        "pct": 7.05
+      },
+      "recomputed_total": 874,
+      "by_subreddit": {
+        "ONrunning": 660,
+        "AskRunningShoeGeeks": 111,
+        "runningshoes": 64,
+        "Sneakers": 31,
+        "runningfashion": 8
+      },
+      "match_excel": true
+    },
+    {
+      "theme": "Everyday / lifestyle wear",
+      "excel": {
+        "rank": 4,
+        "n": 834,
+        "pct": 6.73
+      },
+      "recomputed_total": 834,
+      "by_subreddit": {
+        "ONrunning": 622,
+        "AskRunningShoeGeeks": 127,
+        "runningshoes": 55,
+        "Sneakers": 28,
+        "runningfashion": 2
+      },
+      "match_excel": true
+    },
+    {
+      "theme": "Durability / longevity",
+      "excel": {
+        "rank": 5,
+        "n": 674,
+        "pct": 5.44
+      },
+      "recomputed_total": 674,
+      "by_subreddit": {
+        "ONrunning": 435,
+        "AskRunningShoeGeeks": 142,
+        "runningshoes": 70,
+        "Sneakers": 16,
+        "runningfashion": 11
+      },
+      "match_excel": true
+    },
+    {
+      "theme": "Performance / running / speed",
+      "excel": {
+        "rank": 6,
+        "n": 574,
+        "pct": 4.63
+      },
+      "recomputed_total": 574,
+      "by_subreddit": {
+        "ONrunning": 169,
+        "AskRunningShoeGeeks": 249,
+        "runningshoes": 133,
+        "Sneakers": 2,
+        "runningfashion": 21
+      },
+      "match_excel": true
+    },
+    {
+      "theme": "Injury / support concerns",
+      "excel": {
+        "rank": 7,
+        "n": 489,
+        "pct": 3.95
+      },
+      "recomputed_total": 489,
+      "by_subreddit": {
+        "ONrunning": 244,
+        "AskRunningShoeGeeks": 163,
+        "runningshoes": 75,
+        "Sneakers": 6,
+        "runningfashion": 1
+      },
+      "match_excel": true
+    },
+    {
+      "theme": "Cloud cushioning / cloud feel",
+      "excel": {
+        "rank": 8,
+        "n": 460,
+        "pct": 3.71
+      },
+      "recomputed_total": 460,
+      "by_subreddit": {
+        "ONrunning": 273,
+        "AskRunningShoeGeeks": 122,
+        "runningshoes": 56,
+        "Sneakers": 5,
+        "runningfashion": 4
+      },
+      "match_excel": true
+    }
+  ]
+}
