@@ -1,0 +1,33 @@
+PDFs for Kiran — OnCloud Brand Exploratory notes/analyses
+Folder: C:\Users\Owner\Desktop\UF MBA Y2 Projects\MAR6335 Brand Inventory Project\PDFs for Kiran
+Count: 25
+
+Files:
+  OnCloud_Association_Valence_Percents.pdf (6479 bytes)
+  OnCloud_Associations_By_Source.pdf (9698 bytes)
+  OnCloud_Brand_Analysis_Strategy_Draft.pdf (7127 bytes)
+  OnCloud_Brand_Associations_Expandable.pdf (15731 bytes)
+  OnCloud_Brand_Exploratory_FULL_DRAFT.pdf (17104 bytes)
+  OnCloud_Brand_Exploratory_Report_Outline.pdf (10208 bytes)
+  OnCloud_C2C_Funny_Informative_Quotes.pdf (12967 bytes)
+  OnCloud_C2C_Results_Draft.pdf (14714 bytes)
+  OnCloud_C2C_Subreddit_Sentiment_Knowledge.pdf (17630 bytes)
+  OnCloud_Exhibit_Index.pdf (6117 bytes)
+  OnCloud_GenAI_Disclosure.pdf (4089 bytes)
+  OnCloud_IDENTITY_ASSOCIATIONS_STATUS.pdf (7335 bytes)
+  OnCloud_Moderator_Guide_Timing.pdf (4698 bytes)
+  OnCloud_Perceptual_Map_Sketch.pdf (6691 bytes)
+  OnCloud_Qualitative_Interview_Protocol.pdf (12465 bytes)
+  OnCloud_Qualtrics_Block_Order.pdf (4452 bytes)
+  OnCloud_Quantitative_Survey_Questionnaire.pdf (13161 bytes)
+  OnCloud_QUOTE_VERIFICATION_LIST.pdf (13510 bytes)
+  OnCloud_Recruitment_Aids.pdf (5548 bytes)
+  OnCloud_Report_Cover_Page.pdf (3480 bytes)
+  OnCloud_Slide4_Evidence.pdf (16836 bytes)
+  OnCloud_Submission_Packet_Checklist.pdf (7837 bytes)
+  OnCloud_Survey_Analysis_Shell.pdf (11306 bytes)
+  OnCloud_Survey_Results_Analysis.pdf (17919 bytes)
+  OnCloud_Unaided_Aided_Awareness_Coding_Sheet.pdf (3967 bytes)
+
+Skipped: OnCloud_Presentation_Slide_WordCounts.md (wordcount helper)
+No failures.

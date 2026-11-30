@@ -47,3 +47,7 @@ Format per entry: `(Model name) used to (do task), modified by the student.`
 (Composer) used to recommend exact C2C quotes and proposed Voice of the Customer (slide 17) text from the funny-quotes shortlist and quote verification list, modified by the student.
 (Composer) used to analyze Athletic Shoe Survey Results.xlsx (means, frequencies, CBBE mapping vs C2C) into OnCloud_Survey_Results_Analysis.md and note SVU absence on the image matrix template, modified by the student.
 (Composer) used to convert OnCloud_Survey_Results_Analysis.md to PDF via reportlab (pandoc unavailable), modified by the student.
+
+## 2026-11-30
+
+(Composer) used to batch-convert major OnCloud Brand Sentiment Analysis markdown notes to PDFs in PDFs for Kiran/, modified by the student.
